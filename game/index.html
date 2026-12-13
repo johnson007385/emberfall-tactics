@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — a turn-based tactics game</title>
+<meta name="description" content="Five banner-bearers, three burning maps. A complete turn-based tactics game in the browser: grid movement, terrain cover, abilities, flanking and an enemy AI.">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; background: #140e1c;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #game { display: block; touch-action: none; box-shadow: 0 18px 60px rgba(0,0,0,0.6); }
+  #status {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Emberfall Tactics: command five heroes on a grid, move with the mouse, attack foes in range, use abilities, and end your turn with E"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
